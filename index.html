@@ -11,7 +11,21 @@
     <button aria-label="Search">lupa</button>
     <button aria-label="Menu">menu</button>
   </aside>
-  <!-- Tutaj ogolnie nie dostalem tych przyciskow wiec narazie zostanie tak -->
+  <link rel="stylesheet" href="https://necolas.github.io/normalize.css/8.0.1/normalize.css">
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet">
+</head>
+<body>
+  <aside class="sidebar">
+    <button aria-label="Search">
+        <span class="material-symbols-outlined">search</span>
+    </button>
+
+    <button aria-label="Menu">
+      <span class="material-symbols-outlined">menu</span>
+    </button>
+  </aside>
 
   <header class="header">
     <nav>
@@ -53,7 +67,9 @@ lettuce, all tucked into a toasted sesame bun.</p>
 
       </div>
       <button>Add to Cart</button>
-
+        <button type="button" class="add-to-cart" aria-label="Add to cart">
+          <span class="material-symbols-outlined">shopping_cart</span>
+        </button>
     </section>
     <section class="more">
       <h2>More burgers</h2>
@@ -65,7 +81,7 @@ lettuce, all tucked into a toasted sesame bun.</p>
         <p>Two beef patties, double cheddar and tomato.</p>
         <div class="buy">
           <div class="quantity">
-            <button type="button">−</button><span>0</span><button type="button">+</button>
+            <button type="button">-</button><span>0</span><button type="button">+</button>
           </div>
           <span class="price">$18</span>
           <button type="button" class="add-to-cart" aria-label="Add to cart">🛒</button>
@@ -79,7 +95,7 @@ lettuce, all tucked into a toasted sesame bun.</p>
         <p>Spinach bun, crispy chicken and fresh herbs.</p>
         <div class="buy">
           <div class="quantity">
-            <button type="button">−</button><span>0</span><button type="button">+</button>
+            <button type="button">-</button><span>0</span><button type="button">+</button>
           </div>
           <span class="price">$20</span>
           <button type="button" class="add-to-cart" aria-label="Add to cart">🛒</button>
@@ -93,7 +109,7 @@ lettuce, all tucked into a toasted sesame bun.</p>
         <p>Beetroot bun, spicy beef and mango chili sauce.</p>
         <div class="buy">
           <div class="quantity">
-            <button type="button">−</button><span>0</span><button type="button">+</button>
+            <button type="button">-</button><span>0</span><button type="button">+</button>
           </div>
           <span class="price">$22</span>
           <button type="button" class="add-to-cart" aria-label="Add to cart">🛒</button>
@@ -107,7 +123,7 @@ lettuce, all tucked into a toasted sesame bun.</p>
         <p>Grilled chicken, avocado sauce and spinach.</p>
         <div class="buy">
           <div class="quantity">
-            <button type="button">−</button><span>0</span><button type="button">+</button>
+            <button type="button">-</button><span>0</span><button type="button">+</button>
           </div>
           <span class="price">$14</span>
           <button type="button" class="add-to-cart" aria-label="Add to cart">🛒</button>
